@@ -1,10 +1,8 @@
 # Informe – Taller práctico: Layouts en Android Studio
 
 **Estudiante:** Lady Robalino
-**Carrera:** Computación – UTPL
-**Proyecto:** appLady
-**Repositorio:** https://github.com/LadyRobalino/appLady
-**Fecha:** 11 de diciembre de 2026
+
+
 
 ---
 
