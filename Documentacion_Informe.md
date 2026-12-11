@@ -82,14 +82,30 @@ Si se ponen muchos layouts uno dentro de otro, el celular tarda más en dibujar 
 
 ## 4. Capturas de pantalla
 
-*(Aquí van las capturas de cada ejercicio ejecutándose en el emulador)*
 
 - Pantalla principal con la sección "Taller de Layouts"
+<img width="274" height="600" alt="image" src="https://github.com/user-attachments/assets/f75e5abc-b29c-40ce-8022-ef3218d5a49e" />
+
+  
 - Ejercicio 1 – Tarjeta de perfil
+<img width="267" height="593" alt="image" src="https://github.com/user-attachments/assets/b2b30dad-531e-4de0-a9c8-723f440a4fb5" />
+
+  
 - Ejercicio 2 – Tarjeta de noticia
+<img width="263" height="590" alt="image" src="https://github.com/user-attachments/assets/95bcc9f0-c36f-4084-a8c5-fb76ce5a9437" />
+
+
 - Ejercicio 3 – Login (vertical y horizontal)
+<img width="265" height="578" alt="image" src="https://github.com/user-attachments/assets/efad37d4-42e7-44f9-ab1f-bac791da3b69" />
+
+
 - Ejercicio 4 – Ícono con notificación y banner
+<img width="267" height="596" alt="image" src="https://github.com/user-attachments/assets/1124a28b-b972-49c6-8c47-8d0814cde558" />
+
+
 - Ejercicio 5 – Calculadora
+<img width="262" height="589" alt="image" src="https://github.com/user-attachments/assets/546ccf57-6acf-4c6b-95c1-87b752bf5df1" />
+
 
 ---
 
