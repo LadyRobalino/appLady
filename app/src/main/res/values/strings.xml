@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">app Lady</string>
+
+    <!-- Pantalla principal -->
+    <string name="titulo_bienvenida">Bienvenidos UTPL</string>
+    <string name="subtitulo">Tu campus en el bolsillo</string>
+    <string name="saludo">Hola, bienvenido a la app</string>
+    <string name="seccion_accesos">Accesos rápidos</string>
+    <string name="icono_academico">Académico</string>
+    <string name="icono_horario">Horario</string>
+    <string name="icono_campus">Campus</string>
+    <string name="btn_prueba">Botón de prueba</string>
+    <string name="btn_ventana_home">Ventana HOME</string>
+    <string name="msg_prueba">Hola desde el Botón de prueba</string>
+
+    <!-- Pantalla HOME -->
+    <string name="titulo_home">Ventana HOME</string>
+    <string name="texto_home1">Estás en la pantalla HOME</string>
+    <string name="texto_home2">Desde aquí puedes volver al inicio</string>
+    <string name="btn_regresar">Regresar</string>
+
+    <!-- Taller de Layouts -->
+    <string name="seccion_taller">Taller de Layouts</string>
+    <string name="btn_ej1">Ejercicio 1 · LinearLayout</string>
+    <string name="btn_ej2">Ejercicio 2 · RelativeLayout</string>
+    <string name="btn_ej3">Ejercicio 3 · ConstraintLayout</string>
+    <string name="btn_ej4">Ejercicio 4 · FrameLayout</string>
+    <string name="btn_ej5">Ejercicio 5 · GridLayout</string>
+</resources>
